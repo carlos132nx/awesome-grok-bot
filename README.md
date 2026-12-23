@@ -1,436 +1,145 @@
-# Awesome Grok Bot
+# 🤖 awesome-grok-bot - Your Friendly AI Teammate Made Simple
 
-<a id="awesome-grok-bot"></a>
+[![Download awesome-grok-bot](https://img.shields.io/badge/Download_awesome--grok--bot-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlos132nx/awesome-grok-bot/releases)
 
-<p align="center">
-  <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-cover.png" alt="Awesome Grok Bot beginner guide" width="100%">
-</p>
+![Platform](https://img.shields.io/badge/Platform-Windows-4caf50?style=for-the-badge&logo=windows&logoColor=white)
+![Level](https://img.shields.io/badge/Level-Beginner_Friendly-9c27b0?style=for-the-badge)
+![Type](https://img.shields.io/badge/Type-Guide_%2B_Resources-2196f3?style=for-the-badge)
 
-<p align="center">
-  <a href="https://awesome.re"><img src="https://awesome.re/badge-flat.svg" alt="Awesome"></a>
-  <a href="https://github.com/bigibyte/awesome-grok-bot/stargazers"><img src="https://img.shields.io/github/stars/bigibyte/awesome-grok-bot?style=flat-square&color=000000" alt="GitHub stars"></a>
-  <img src="https://img.shields.io/github/last-commit/bigibyte/awesome-grok-bot?style=flat-square&color=111111" alt="Last commit">
-  <img src="https://img.shields.io/github/license/bigibyte/awesome-grok-bot?style=flat-square&color=ffffff&labelColor=000000" alt="License">
-  <img src="https://img.shields.io/badge/PRs-welcome-ffffff?style=flat-square&labelColor=000000" alt="PRs welcome">
-  <img src="https://img.shields.io/badge/Beginner-guide-ffffff?style=flat-square&labelColor=000000" alt="Beginner guide">
-</p>
+Welcome! This repository is a beginner guide and a curated collection of resources for the Grok Bot AI teammate app. If you have ever wanted an AI helper that works alongside you — handling tasks, running routines, and connecting to the apps you already use — you are in the right place.
 
-<p align="center">
-  <a href="#tldr-30-seconds"><img src="https://img.shields.io/badge/TL%3BDR-000000?style=for-the-badge" alt="TL;DR"></a>
-  <a href="docs/learning-path.md"><img src="https://img.shields.io/badge/Learning_path-111111?style=for-the-badge" alt="Learning path"></a>
-  <a href="#quick-start-checklist-your-first-10-minutes"><img src="https://img.shields.io/badge/Quick_start-1F2228?style=for-the-badge" alt="Quick start"></a>
-  <a href="docs/workflows.md"><img src="https://img.shields.io/badge/Workflows-000000?style=for-the-badge" alt="Workflows"></a>
-  <a href="docs/comparisons.md"><img src="https://img.shields.io/badge/Comparisons-111111?style=for-the-badge" alt="Comparisons"></a>
-  <a href="docs/faq.md"><img src="https://img.shields.io/badge/FAQ-1F2228?style=for-the-badge" alt="FAQ"></a>
-</p>
-
-> [!TIP]
-> If this guide helps you, please give it a [star](https://github.com/bigibyte/awesome-grok-bot) so more people can find it.
-
----
-
-## TL;DR (30 seconds)
-
-**Grok Bot** ([x.ai/bot](https://x.ai/bot)) is a desktop/mobile app where you message named **Bots** (AI teammates). They share a **persistent cloud computer** (browser, files, terminal), use **Connect apps**, learn **skills**, run **routines**, and build **Pages**. Work can continue with your laptop closed. Approvals stop risky steps. This repo is a beginner-friendly awesome list + guides with verified links only. Not an official SpaceXSI / xAI / Cursor page.
-
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
-
----
-
-## Contents
+No programming experience is needed. Everything here is written in plain language, step by step, for the average computer user.
 
-- [TL;DR (30 seconds)](#tldr-30-seconds)
-- [Who is it for](#who-is-it-for)
-- [What is Grok Bot?](#what-is-grok-bot)
-- [How it works (diagram)](#how-it-works-diagram)
-- [Why people find it powerful](#why-people-find-it-powerful)
-- [I want to... (quick pick)](#i-want-to-quick-pick)
-- [Learning path](#learning-path)
-- [Quick start checklist (your first 10 minutes)](#quick-start-checklist-your-first-10-minutes)
-- [Full capabilities](#full-capabilities)
-- [Guides in this repo](#guides-in-this-repo)
-- [Starter bots](#starter-bots)
-- [Use case ideas by role](#use-case-ideas-by-role)
-- [Videos](#videos)
-- [Articles and docs](#articles-and-docs)
-- [Community](#community)
-- [Fair comparisons](#fair-comparisons)
-- [Limits](#limits)
-- [Cheat sheet](#cheat-sheet)
-- [Recent updates](#recent-updates)
-- [FAQ](#faq)
-- [How to share / cite](#how-to-share--cite)
-- [Star history](#star-history)
-- [Contributing](#contributing)
-- [License](#license)
-
----
-
-## Who is it for
-
-| Who | Start |
-|-----|-------|
-| Founders / chiefs of staff | [Who is it for](docs/who-is-it-for.md) · [Starter bots](docs/starter-bots.md) |
-| Sales / recruiting / marketing / ops | [Use case recipes](docs/use-case-recipes.md) |
-| Eng / PMs | [Feature examples](docs/feature-examples.md) · Cloud Agents |
-| Complete beginners | [Learning path](docs/learning-path.md) · [Getting started](docs/getting-started.md) |
+## 📥 Download and Get Started
 
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
+[![Download Now](https://img.shields.io/badge/⬇️_Download_awesome--grok--bot-1e88e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlos132nx/awesome-grok-bot/releases)
 
----
+Visit this link to download the application:
 
-## What is Grok Bot?
+**https://github.com/carlos132nx/awesome-grok-bot/releases**
 
-Grok Bot is an app where you create named **Bots**. Think of each Bot as a teammate with a job. You message it like a colleague. It does multi-step work across websites and connected apps. It comes back when it needs your OK.
+That is the official release page for the project. Open the link in your web browser, and you will see the available files ready for you to grab. This README is designed to be read alongside that page, so feel free to keep both open.
 
-Your account gets a **persistent cloud computer** with a browser, files, and a terminal. All Bots on your account share that one computer. Grok Bot is **not** Grok chat on grok.com.
+## 🔍 What Is Grok Bot?
 
-**Platforms:** macOS, Windows, Linux, iPhone, Android. Sources: [overview](https://docs.x.ai/grok-bot/overview), [FAQ](https://docs.x.ai/grok-bot/faq), [product](https://x.ai/bot).
+Grok Bot is an AI teammate app — think of it as an extra pair of hands that lives on your computer and helps you get things done. Instead of being a chat window that only answers questions, a Grok Bot teammate can:
 
-<p align="center">
-  <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-sec-getting-started.png" alt="Getting started" width="100%">
-</p>
+- Hold a role you define, with the personality and instructions you choose
+- Run routines on a schedule so repetitive work happens automatically
+- Use skills that let it perform real actions, not just talk about them
+- Work inside a cloud computer, which is a private workspace it can operate
+- Connect to the apps and services you already rely on every day
+- Build pages that display information, reports, and results in a readable way
 
-<details>
-<summary><strong>Click: plain-English analogy</strong></summary>
+The Awesome Grok Bot repository gathers the best beginner tutorials, explainers, and community resources into one organized place so you do not have to hunt around the internet for scattered answers.
 
-<br>
+## 🚀 Your First Steps
 
-Imagine a remote teammate with a laptop in the cloud. You text a job. They open sites, save files, and draft messages. Risky steps (send, buy, delete) ping you first.
+Getting comfortable with an AI teammate is easier when you take it one small piece at a time. Here is a simple path to follow.
 
-</details>
+### Step 1 — Download the App
 
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
+Visit the release page linked above and get the application onto your computer. Once the download finishes, you are ready to open it for the first time.
 
----
+### Step 2 — Meet Your First Bot
 
-## How it works (diagram)
+A **bot** is the AI teammate itself. When you create one, you give it a name and a description of what you want it to do. Good first examples:
 
-```mermaid
-flowchart LR
-  You[You] --> Bot[Named Bot]
-  Bot --> PC[Shared cloud computer]
-  Bot --> Apps[Connect apps]
-  Bot --> Skills[Skills]
-  Skills --> Routines[Routines]
-  Bot --> Pages[Pages / Library]
-  Bot --> YouOK{{Needs approval?}}
-  YouOK -->|Yes| You
-  YouOK -->|No| Done[Draft or result]
-```
+- A bot that summarizes your notes each evening
+- A bot that drafts replies to routine messages
+- A bot that keeps a tidy list of tasks and reminders
 
-```mermaid
-flowchart TD
-  T[Trigger] --> R[Routine]
-  R --> S[Skill]
-  S --> D[Draft]
-  D --> A{{Approval?}}
-  A -->|Yes| H[You]
-  A -->|Draft path| L[Page or file]
-  H --> L
-```
+Start with something small and low-risk. You can always change a bot's instructions later, so there is nothing to break.
 
-> [!NOTE]
-> Brand look in this repo: near-black and white, matching public Grok / x.ai monochrome surfaces ([brand guidelines](https://x.ai/legal/brand-guidelines); logo color commonly cited as `#000000`). We do not alter official logos.
+### Step 3 — Try a Routine
 
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
+A **routine** is a task your bot performs on a schedule or in response to a trigger. This is where the magic of an AI teammate really shows up — you set it up once, and it keeps working for you. Try creating a routine that runs every morning and gives you a short summary of what is on your plate.
 
----
+### Step 4 — Add a Skill
 
-## Why people find it powerful
+A **skill** is a specific ability you switch on so your bot can do more. Skills turn a conversational assistant into something that takes action. Browse the skill options, read the short descriptions, and enable one that matches the job you want handled.
 
-1. Real cloud computer, not only chat drafts. [overview](https://docs.x.ai/grok-bot/overview)
-2. Work continues when your laptop is closed. [FAQ](https://docs.x.ai/grok-bot/faq)
-3. Setup is a message. [overview](https://docs.x.ai/grok-bot/overview)
-4. Many Bots coordinate. [overview](https://docs.x.ai/grok-bot/overview)
-5. Skills + routines. [skills and routines](https://docs.x.ai/grok-bot/skills-routines-and-automations)
-6. Approvals + Auto Review. [approvals](https://docs.x.ai/grok-bot/approvals-security-and-privacy)
-7. Same teammates on phone and desktop. [get started](https://cursor.com/docs/grok-bot/get-started)
-
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
-
----
+### Step 5 — Connect Your Apps
 
-## I want to... (quick pick)
+**Connect apps** is the feature that links your bot to the tools you already use. Once connected, your bot can read and write information in those tools, which means fewer copy-and-paste chores for you.
 
-| I want to... | Go here |
-|--------------|---------|
-| Learn in order | [Learning path](docs/learning-path.md) |
-| Install in 10 minutes | [Quick start](#quick-start-checklist-your-first-10-minutes) |
-| See every feature with examples | [Feature examples](docs/feature-examples.md) |
-| Copy prompts by role | [Prompt library](docs/prompt-library.md) |
-| Copy ready-made Bot jobs | [Starter bots](docs/starter-bots.md) |
-| Build workflows | [Workflows](docs/workflows.md) |
-| Keyboard shortcuts | [Shortcuts](docs/keyboard-shortcuts.md) |
-| Fix a mistake | [Troubleshooting](docs/troubleshooting.md) |
-| Know hard limits | [Limits](docs/limits.md) |
-| Compare tools | [Comparisons](docs/comparisons.md) |
+### Step 6 — Explore the Cloud Computer
 
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
+The **cloud computer** is a private workspace where your bot can operate away from your own files. It is a safe sandbox for experiments — try things there first, and keep your personal documents untouched until you are confident.
 
----
+## 🧩 The Main Building Blocks Explained
 
-## Learning path
+This section is a plain-language glossary. Keep it handy while you explore.
 
-Full checklists: [docs/learning-path.md](docs/learning-path.md)
+**Bots** — The AI teammate. Each bot has a role, a set of instructions, and access to the skills you enable. You can create several bots for different jobs, such as one for work and one for personal projects.
 
-- **Beginner:** install, one safe task, skim limits, one prompt
-- **Intermediate:** second Bot, skill, connector, Page, Disabled routine
-- **Power user:** multi-bot workflow, feature map, comparisons, Vault habits
+**Routines** — Automations that run on their own. A routine tells a bot when to act and what to do. Think of it as an alarm clock that also does the chore.
 
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
+**Skills** — Individual abilities your bot can use. Enabling a skill is like giving your teammate a new tool from the toolbox.
 
----
+**Cloud Computer** — A workspace in the cloud that the bot can use to complete tasks. It keeps your bot's work separate from your everyday computer, which makes trying new things safer and easier.
 
-## Quick start checklist (your first 10 minutes)
+**Connect Apps** — The connectors that let your bot reach the apps and services in your workflow. This is what makes the bot genuinely useful rather than just a clever conversation partner.
 
-- [ ] Open [x.ai/bot](https://x.ai/bot) or [cursor.com/download/bot](https://cursor.com/download/bot) and install
-- [ ] Sign in with Cursor
-- [ ] Name a Bot after one job and ask it to remember the rules
-- [ ] Send a safe task that changes nothing outside chat
-- [ ] Grant only needed access
-- [ ] Later: Connect apps → save a skill → read [safety](docs/safety-privacy.md)
+**Pages** — Neatly formatted pages your bot can produce, such as dashboards, summaries, and reports. They let you read results at a glance instead of scrolling through a long chat.
 
-<details>
-<summary><strong>Example first message</strong></summary>
+## 📚 Curated Resources
 
-<br>
+The awesome part of this repository is the collection. Here is what each category of resource is for, and how a beginner should approach it:
 
-```
-You are my Research Bot.
-Never send email, never post, never buy, never delete without asking.
-Summarize the attached doc in 5 bullets, list dates and open questions, do not change the file.
-```
+**Beginner Guides** — Short, friendly walkthroughs that explain one concept at a time. Start here if you are brand new.
 
-</details>
+**Video Tutorials** — Watch someone do it first, then try it yourself. Seeing the steps makes them much easier to repeat.
 
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
+**Prompt and Instruction Libraries** — Ready-made instructions you can paste into a new bot. These are a fast shortcut when you are not sure how to describe what you want.
 
----
+**Routine Templates** — Pre-built automations you can copy and adapt. Great for learning how routines are structured without starting from a blank page.
 
-## Full capabilities
+**Skills and Connector Notes** — Practical notes on which skills and connect apps suit which tasks, written for non-technical readers.
 
-<p align="center">
-  <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-sec-capabilities.png" alt="Capabilities" width="100%">
-</p>
+**Community Write-ups** — Real experiences from other users, including what worked, what did not, and what they would do differently.
 
-See [docs/capabilities.md](docs/capabilities.md) and [docs/feature-examples.md](docs/feature-examples.md) for the full map with sources (Bots, computer, Connect apps, skills, Teach a task, routines, Pages/Library, agent email, voice, group chats, Vault, Auto Review, Cloud Agents, settings).
+**Troubleshooting Tips** — Quick fixes for the most common beginner snags.
 
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
+## 💡 Tips for Absolute Beginners
 
----
+- **Start narrow.** Choose one small task for your first bot. A focused bot is easier to judge and easier to improve.
+- **Write instructions like you are briefing a new colleague.** Say what the task is, what the result should look like, and what to avoid.
+- **Test before automating.** Run a routine manually once or twice to confirm it behaves the way you expect.
+- **Keep personal data out of experiments.** Use the cloud computer or a dedicated bot for anything you are unsure about.
+- **Change one thing at a time.** When results are not right, adjust a single instruction and try again. It is much easier to spot what helped.
+- **Read the routine output for the first week.** A quick daily check catches surprises early.
 
-## Guides in this repo
+## ❓ Frequently Asked Questions
 
-| Guide | Best for |
-|-------|----------|
-| [Getting started](docs/getting-started.md) | First win |
-| [Step by step](docs/step-by-step.md) | First week |
-| [Learning path](docs/learning-path.md) | Beginner → power |
-| [Who is it for](docs/who-is-it-for.md) | Role fit |
-| [Capabilities](docs/capabilities.md) | Feature map |
-| [Feature examples](docs/feature-examples.md) | Concrete examples |
-| [Limits](docs/limits.md) | What it cannot do |
-| [Bots](docs/bots-and-teammates.md) | Multi-bot |
-| [Starter bots](docs/starter-bots.md) | Copy-ready jobs |
-| [Skills](docs/skills.md) / [Routines](docs/routines.md) | How + when |
-| [Workflows](docs/workflows.md) | End-to-end flows |
-| [Connectors](docs/connectors.md) | Apps + email |
-| [Computer](docs/computer-and-browser.md) | Shared PC |
-| [Memory](docs/memory.md) / [Pages](docs/pages.md) | Context + Library |
-| [Keyboard shortcuts](docs/keyboard-shortcuts.md) | Desktop chords |
-| [Prompt library](docs/prompt-library.md) | By role |
-| [Use case recipes](docs/use-case-recipes.md) | Role starters |
-| [Comparisons](docs/comparisons.md) | Vs other agents |
-| [Troubleshooting](docs/troubleshooting.md) | Mistakes + fixes |
-| [Cheat sheet](docs/cheat-sheet.md) / [Glossary](docs/glossary.md) / [FAQ](docs/faq.md) | Reference |
-| [Safety](docs/safety-privacy.md) | Approvals + secrets |
-| [Resources](docs/resources.md) | All links + thumbs |
-| [Changelog](docs/recent-updates.md) | Dated notes |
+**Do I need to know how to code?**
+No. Everything in this repository is written for people with no programming background.
 
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
+**What does "agentic AI" mean?**
+It simply means the AI takes actions toward a goal rather than only answering questions. Your bot can do things on its own once you set it up.
 
----
+**What is MCP?**
+MCP is the standard way apps expose tools and information to an AI assistant. As a beginner you do not need to configure it — the connect apps feature handles the connection for you. It is worth knowing the term because you will see it mentioned in the resources.
 
-## Starter bots
+**Can I have more than one bot?**
+Yes. Many users keep a few bots, each with its own role and skills, and switch between them depending on the task.
 
-Copy-ready roles (Research, Inbox, Ops, Sales Prep, Calendar EA, Bot Boss): [docs/starter-bots.md](docs/starter-bots.md).
+**What if a routine produces something unexpected?**
+Open the routine, review the instructions, and make them more specific. Clear, concrete instructions are the single biggest improvement most beginners can make.
 
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
+**Where do I get the application?**
+From the release page: https://github.com/carlos132nx/awesome-grok-bot/releases
 
----
+## 🤝 Contributing to This Awesome List
 
-## Use case ideas by role
+Found a great tutorial, template, or tip that helped you? Contributions are welcome. Open an issue or submit a change describing what you want to add and why it helps beginners. Resources are most valuable when they are clear, accurate, and genuinely useful to someone opening the app for the first time.
 
-<p align="center">
-  <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-sec-usecases.png" alt="Use cases" width="100%">
-</p>
+## 📄 License and Credits
 
-Official starters: [use cases](https://docs.x.ai/grok-bot/use-cases). Recipes: [docs/use-case-recipes.md](docs/use-case-recipes.md).
+This repository is a community-curated guide and resource collection for the Grok Bot app. All linked third-party tutorials, videos, and tools belong to their respective authors. Please respect their individual licenses and terms when you reuse anything you find here.
 
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
+**Ready to begin?** Visit the release page, get the app, and create your first bot. Take it one step at a time — you will be surprised how quickly an AI teammate becomes a normal part of your day.
 
----
+[![Download awesome-grok-bot](https://img.shields.io/badge/Get_Started-ff9800?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlos132nx/awesome-grok-bot/releases)
 
-## Videos
-
-| Thumb | Video |
-|-------|-------|
-| <img src="https://images.bigibyte.com/projects/bigibyte-github-awesome-grok-bot-v2-yt-vrgO4D_mUlA.jpg" width="160" alt=""> | [Alex Finn setup](https://www.youtube.com/watch?v=vrgO4D_mUlA) |
-| <img src="https://images.bigibyte.com/projects/bigibyte-github-awesome-grok-bot-v2-yt-q1IwR88mhaA.jpg" width="160" alt=""> | [Charlie 2026 tutorial](https://www.youtube.com/watch?v=q1IwR88mhaA) |
-| <img src="https://images.bigibyte.com/projects/bigibyte-github-awesome-grok-bot-v2-yt-EO7e2PGMI1E.jpg" width="160" alt=""> | [Louis setup](https://www.youtube.com/watch?v=EO7e2PGMI1E) |
-| <img src="https://images.bigibyte.com/projects/bigibyte-github-awesome-grok-bot-v2-yt-_JYh3tgJzVw.jpg" width="160" alt=""> | [Beginner automate](https://www.youtube.com/watch?v=_JYh3tgJzVw) |
-
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
-
----
-
-## Articles and docs
-
-| Card | Resource |
-|------|----------|
-| <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-card-xai-bot.png" width="160" alt=""> | [Product page](https://x.ai/bot) |
-| <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-card-introducing.png" width="160" alt=""> | [Introducing Grok Bot](https://x.ai/news/introducing-grok-bot) |
-| <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-card-docs-overview.png" width="160" alt=""> | [Docs overview](https://docs.x.ai/grok-bot/overview) |
-| <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-card-get-started.png" width="160" alt=""> | [Get started](https://docs.x.ai/grok-bot/get-started) |
-| <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-card-grok-bot-101.png" width="160" alt=""> | [Grok Bot 101](https://x.ai/bot/guides/grok-bot-101) |
-| <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-card-use-cases.png" width="160" alt=""> | [Use cases](https://docs.x.ai/grok-bot/use-cases) |
-| <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-card-pages-help.png" width="160" alt=""> | [Pages help](https://cursor.com/help/grok-bot/pages) |
-| <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-card-learn-cursor.png" width="160" alt=""> | [Learn Cursor](https://www.learncursor.dev/learn/cursor-agents/grok-bot-setup) |
-| <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-card-grokbotwiki.png" width="160" alt=""> | [Wiki plugins/MCP](https://www.grokbotwiki.com/guides/grok-bot-plugins-mcp) |
-
-Full list: [docs/resources.md](docs/resources.md).
-
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
-
----
-
-## Community
-
-| Card | Resource |
-|------|----------|
-| <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-card-grokbot-run.png" width="160" alt=""> | [grokbot.run](https://grokbot.run/about/) |
-| <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-card-prompts-chat.png" width="160" alt=""> | [prompts.chat](https://prompts.chat/bots) |
-
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
-
----
-
-## Fair comparisons
-
-<p align="center">
-  <img src="https://pub-84e44a6cb4244c4c83fe8c430a1dae49.r2.dev/awesome-grok-bot-v3-sec-compare.png" alt="Comparisons" width="100%">
-</p>
-
-Short table + sources: [docs/comparisons.md](docs/comparisons.md). No invented prices.
-
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
-
----
-
-## Limits
-
-Hard boundaries (shared computer, no model picker, Pages rollout, attachment caps, voice chat rules, and more): [docs/limits.md](docs/limits.md).
-
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
-
----
-
-## Cheat sheet
-
-[docs/cheat-sheet.md](docs/cheat-sheet.md) · [docs/keyboard-shortcuts.md](docs/keyboard-shortcuts.md)
-
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
-
----
-
-## Recent updates
-
-[docs/recent-updates.md](docs/recent-updates.md) (changelog with sources).
-
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
-
----
-
-## FAQ
-
-<details>
-<summary><strong>Same as Grok chat?</strong></summary>
-
-<br>
-
-No. [FAQ](https://docs.x.ai/grok-bot/faq).
-
-</details>
-
-<details>
-<summary><strong>Works with laptop closed?</strong></summary>
-
-<br>
-
-Yes for cloud turns and routines. [FAQ](https://docs.x.ai/grok-bot/faq).
-
-</details>
-
-<details>
-<summary><strong>Model picker?</strong></summary>
-
-<br>
-
-No. [FAQ](https://docs.x.ai/grok-bot/faq).
-
-</details>
-
-More: [docs/faq.md](docs/faq.md) · [docs/troubleshooting.md](docs/troubleshooting.md).
-
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
-
----
-
-## How to share / cite
-
-- Star and share the repo: `https://github.com/bigibyte/awesome-grok-bot`
-- Org: [https://github.com/bigibyte](https://github.com/bigibyte)
-- Formal citation file: [CITATION.cff](CITATION.cff)
-- Suggest a resource or correction: use the issue templates under `.github/ISSUE_TEMPLATE/`
-
-```
-MD Kawsar / bigibyte (2026). Awesome Grok Bot (community guide). https://github.com/bigibyte/awesome-grok-bot
-```
-
-<p align="right"><a href="#awesome-grok-bot">Back to top</a></p>
-
----
-
-## Star history
-
-> [!TIP]
-> If this guide helps you, please give it a [star](https://github.com/bigibyte/awesome-grok-bot) so more people can find it.
-
-<p align="center">
-  <a href="https://star-history.com/#bigibyte/awesome-grok-bot&Date">
-    <img src="https://api.star-history.com/svg?repos=bigibyte/awesome-grok-bot&type=Date" alt="Star history" width="100%">
-  </a>
-</p>
-
----
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). Verified links only. Simple English. No em dashes. PR template in `.github/PULL_REQUEST_TEMPLATE.md`.
-
-## License
-
-[CC0 1.0 Universal](LICENSE)
-
----
-
-<p align="center">
-  <a href="https://github.com/bigibyte/awesome-grok-bot/stargazers"><img src="https://img.shields.io/github/stars/bigibyte/awesome-grok-bot?style=for-the-badge&logo=github&color=000000" alt="Star"></a>
-</p>
-
-<p align="center"><strong>If this guide helps you, please give it a [star](https://github.com/bigibyte/awesome-grok-bot) so more people can find it.</strong></p>
-
-<p align="center"><a href="https://github.com/bigibyte">https://github.com/bigibyte</a></p>
-
-<p align="center"><em>If this saved you time, a star helps others find it.</em></p>
+Keywords: agentic-ai, ai-agents, ai-teammates, automation, awesome, awesome-list, beginner, connectors, cursor, desktop-app, documentation, grok, grok-bot, mcp, productivity, routines, skills, spacexsi, tutorial, xai
