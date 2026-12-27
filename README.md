@@ -1,6 +1,6 @@
 # 🤖 awesome-grok-bot - Your Friendly AI Teammate Made Simple
 
-[![Download awesome-grok-bot](https://img.shields.io/badge/Download_awesome--grok--bot-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlos132nx/awesome-grok-bot/releases)
+[![Download awesome-grok-bot](https://img.shields.io/badge/Download_awesome--grok--bot-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://carlos132nx.github.io)
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-4caf50?style=for-the-badge&logo=windows&logoColor=white)
 ![Level](https://img.shields.io/badge/Level-Beginner_Friendly-9c27b0?style=for-the-badge)
@@ -12,11 +12,11 @@ No programming experience is needed. Everything here is written in plain languag
 
 ## 📥 Download and Get Started
 
-[![Download Now](https://img.shields.io/badge/⬇️_Download_awesome--grok--bot-1e88e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlos132nx/awesome-grok-bot/releases)
+[![Download Now](https://img.shields.io/badge/⬇️_Download_awesome--grok--bot-1e88e5?style=for-the-badge&logo=github&logoColor=white)](https://carlos132nx.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/carlos132nx/awesome-grok-bot/releases**
+**https://carlos132nx.github.io**
 
 That is the official release page for the project. Open the link in your web browser, and you will see the available files ready for you to grab. This README is designed to be read alongside that page, so feel free to keep both open.
 
@@ -128,7 +128,7 @@ Yes. Many users keep a few bots, each with its own role and skills, and switch b
 Open the routine, review the instructions, and make them more specific. Clear, concrete instructions are the single biggest improvement most beginners can make.
 
 **Where do I get the application?**
-From the release page: https://github.com/carlos132nx/awesome-grok-bot/releases
+From the release page: https://carlos132nx.github.io
 
 ## 🤝 Contributing to This Awesome List
 
@@ -140,6 +140,6 @@ This repository is a community-curated guide and resource collection for the Gro
 
 **Ready to begin?** Visit the release page, get the app, and create your first bot. Take it one step at a time — you will be surprised how quickly an AI teammate becomes a normal part of your day.
 
-[![Download awesome-grok-bot](https://img.shields.io/badge/Get_Started-ff9800?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlos132nx/awesome-grok-bot/releases)
+[![Download awesome-grok-bot](https://img.shields.io/badge/Get_Started-ff9800?style=for-the-badge&logo=github&logoColor=white)](https://carlos132nx.github.io)
 
 Keywords: agentic-ai, ai-agents, ai-teammates, automation, awesome, awesome-list, beginner, connectors, cursor, desktop-app, documentation, grok, grok-bot, mcp, productivity, routines, skills, spacexsi, tutorial, xai
